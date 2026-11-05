@@ -47,7 +47,7 @@ https://youtu.be/AhFoQBbOGS8
 4. The game will automatically open in your browser at `http://localhost:3000`
 
 ### Running Tests
-Run `npm test` to execute the test suite in `tests/` via `react-scripts test`.
+Run `npm test` to execute the test suite in `tests/` via `react-scripts test`. This launches Jest in interactive watch mode (it won't exit on its own); press `q` to quit, or set `CI=true` before the command to run once and exit.
 
 ## How to Run the Program
 
