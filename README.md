@@ -4,7 +4,7 @@
 A React-based word guessing game inspired by Wordle.
 
 ## Video Link
-https://youtu.be/AhFoQBbOGS8
+Demo video of the game in action: https://youtu.be/AhFoQBbOGS8
 
 ## Features
 - Multiple word categories (Food, Sports, Animals, Countries, Family, Random)
