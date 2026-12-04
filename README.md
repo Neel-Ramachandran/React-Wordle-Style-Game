@@ -6,6 +6,9 @@ A React-based word guessing game inspired by Wordle.
 ## Video Link
 Demo video of the game in action: https://youtu.be/AhFoQBbOGS8
 
+## Screenshots
+Gameplay screenshots are available in the `docs/` directory.
+
 ## Features
 - Multiple word categories (Food, Sports, Animals, Countries, Family, Random)
 - Color-coded feedback system:
