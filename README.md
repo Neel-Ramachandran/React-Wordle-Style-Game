@@ -84,6 +84,7 @@ React-Wordle-Style-Game/
 - `index.css` - Global styles
 
 ### Key Components
+These are rendered conditionally within the single `App` component in `App.js`, not separate component files:
 - **Category Selection Screen** - Allows users to choose word category
 - **Game Screen** - Main gameplay interface with letter grid
 - **Win/Loss Screens** - End game displays with results
